@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="480.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.videojuego.MenuController">
+   <children>
+      <ImageView fitHeight="480.0" fitWidth="711.0" layoutX="-5.0" pickOnBounds="true">
+         <image>
+            <Image url="@ImagenesFXML/kirbyMain3.jpg" />
+         </image>
+      </ImageView>
+      <Button fx:id="iniciarJuego" layoutX="576.0" layoutY="24.0" mnemonicParsing="false" onAction="#inicioJuego" prefHeight="41.0" prefWidth="109.0" style="-fx-background-color: #01386A;" text="Iniciar Juego" textFill="WHITE">
+         <font>
+            <Font name="Microsoft JhengHei Bold" size="12.0" />
+         </font></Button>
+      <HBox layoutX="11.0" layoutY="212.0" prefHeight="174.0" prefWidth="807.0">
+         <children>
+            <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@ImagenesFXML/KirbyCharacters.jpg" />
+               </image>
+               <HBox.margin>
+                  <Insets right="125.0" />
+               </HBox.margin>
+            </ImageView>
+            <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@ImagenesFXML/PikachuCharacter.png" />
+               </image>
+               <HBox.margin>
+                  <Insets right="125.0" />
+               </HBox.margin>
+            </ImageView>
+            <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@ImagenesFXML/SonicCharacter.png" />
+               </image>
+               <HBox.margin>
+                  <Insets right="125.0" />
+               </HBox.margin>
+            </ImageView>
+         </children>
+      </HBox>
+      <Text fill="#8886ea" layoutX="213.0" layoutY="63.0" strokeType="OUTSIDE" strokeWidth="0.0" text="SpriteDash" textAlignment="CENTER" wrappingWidth="275.73670959472656">
+         <font>
+            <Font name="Malgun Gothic" size="44.0" />
+         </font>
+      </Text>
+      <Text fill="#7ddfff" fontSmoothingType="LCD" layoutX="233.0" layoutY="161.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Selecciona tu Jugador" wrappingWidth="263.7366638183594">
+         <font>
+            <Font name="Malgun Gothic Bold" size="22.0" />
+         </font>
+      </Text>
+      <Button fx:id="btnKirby" layoutX="20.0" layoutY="386.0" mnemonicParsing="false" onAction="#inicioKirby" prefHeight="41.0" prefWidth="109.0" style="-fx-background-color: #FEB6C7;" text="Kirby" textFill="WHITE">
+         <font>
+            <Font name="Microsoft JhengHei Bold" size="12.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnPikachu" layoutX="295.0" layoutY="386.0" mnemonicParsing="false" onAction="#inicioPikachu" prefHeight="41.0" prefWidth="109.0" style="-fx-background-color: #FCD951;" text="Pikachu" textFill="WHITE">
+         <font>
+            <Font name="Microsoft JhengHei Bold" size="12.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnSonic" layoutX="576.0" layoutY="386.0" mnemonicParsing="false" onAction="#inicioSonic" prefHeight="41.0" prefWidth="109.0" style="-fx-background-color: #0076FE;" text="Sonic" textFill="WHITE">
+         <font>
+            <Font name="Microsoft JhengHei Bold" size="12.0" />
+         </font>
+      </Button>
+      <Button fx:id="iniciarJuego2" layoutX="576.0" layoutY="84.0" mnemonicParsing="false" onAction="#comoJugarView" prefHeight="41.0" prefWidth="109.0" style="-fx-background-color: #722F37;" text="Como Jugar" textFill="WHITE">
+         <font>
+            <Font name="Microsoft JhengHei Bold" size="12.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

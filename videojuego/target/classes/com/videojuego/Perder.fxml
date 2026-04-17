@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="480.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.videojuego.PerderController">
+   <children>
+      <ImageView fitHeight="489.0" fitWidth="700.0" layoutY="-1.0" pickOnBounds="true">
+         <image>
+            <Image url="@ImagenesFXML/EndGame.jpg" />
+         </image>
+      </ImageView>
+      <Text fill="WHITE" layoutX="179.0" layoutY="58.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Perdiste, deseas continuar?">
+         <font>
+            <Font name="Microsoft YaHei UI Bold" size="25.0" />
+         </font>
+      </Text>
+      <Button layoutX="191.0" layoutY="223.0" mnemonicParsing="false" onAction="#continuarJuego" prefHeight="91.0" prefWidth="142.0" style="-fx-background-color: #C7EA46;" text="Si">
+         <font>
+            <Font name="Microsoft YaHei UI" size="12.0" />
+         </font>
+      </Button>
+      <Button layoutX="396.0" layoutY="223.0" mnemonicParsing="false" onAction="#salirJuego" prefHeight="91.0" prefWidth="142.0" style="-fx-background-color: #CD4E25;" text="No" />
+   </children>
+</AnchorPane>
